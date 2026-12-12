@@ -1,0 +1,349 @@
+{
+  "motifs": [
+    {
+      "id": "M01",
+      "name": "双鸟对影",
+      "series": "花鸟草木",
+      "features": "对称长尾与中心留白",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M01_双鸟对影.jpg"
+    },
+    {
+      "id": "M02",
+      "name": "环游小鱼",
+      "series": "花鸟草木",
+      "features": "鱼身环绕圆心",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M02_环游小鱼.jpg"
+    },
+    {
+      "id": "M03",
+      "name": "展翅蝶影",
+      "series": "花鸟草木",
+      "features": "双翅展开、翅面有点",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M03_展翅蝶影.jpg"
+    },
+    {
+      "id": "M04",
+      "name": "一枝花信",
+      "series": "花鸟草木",
+      "features": "枝叶衬托单花",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M04_一枝花信.jpg"
+    },
+    {
+      "id": "M05",
+      "name": "卷叶蕨枝",
+      "series": "花鸟草木",
+      "features": "蕨叶镜像、端部卷曲",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M05_卷叶蕨枝.jpg"
+    },
+    {
+      "id": "M06",
+      "name": "莲蓬团花",
+      "series": "花鸟草木",
+      "features": "圆心外放射莲蓬",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M06_莲蓬团花.jpg"
+    },
+    {
+      "id": "M07",
+      "name": "折角回纹",
+      "series": "几何秩序",
+      "features": "方折连续、转角方正",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M07_折角回纹.jpg"
+    },
+    {
+      "id": "M08",
+      "name": "卷云纹",
+      "series": "几何秩序",
+      "features": "卷线成对、云头相接",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M08_卷云纹.jpg"
+    },
+    {
+      "id": "M09",
+      "name": "八角星芒",
+      "series": "几何秩序",
+      "features": "菱形针脚、八角辐射",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M09_八角星芒.jpg"
+    },
+    {
+      "id": "M10",
+      "name": "米点连环",
+      "series": "几何秩序",
+      "features": "细点构成圆环",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M10_米点连环.jpg"
+    },
+    {
+      "id": "M11",
+      "name": "山齿横带",
+      "series": "几何秩序",
+      "features": "山齿与横线交替",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M11_山齿横带.jpg"
+    },
+    {
+      "id": "M12",
+      "name": "阶梯菱格",
+      "series": "几何秩序",
+      "features": "阶梯状嵌套菱形",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M12_阶梯菱格.jpg"
+    },
+    {
+      "id": "M13",
+      "name": "叠岭层云",
+      "series": "山水聚落",
+      "features": "山脊线叠置",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M13_叠岭层云.jpg"
+    },
+    {
+      "id": "M14",
+      "name": "溪上木桥",
+      "series": "山水聚落",
+      "features": "桥横跨水面",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M14_溪上木桥.jpg"
+    },
+    {
+      "id": "M15",
+      "name": "山居屋影",
+      "series": "山水聚落",
+      "features": "屋顶层叠",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M15_山居屋影.jpg"
+    },
+    {
+      "id": "M16",
+      "name": "层层梯田",
+      "series": "山水聚落",
+      "features": "田埂多层曲线",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M16_层层梯田.jpg"
+    },
+    {
+      "id": "M17",
+      "name": "田间曲水",
+      "series": "山水聚落",
+      "features": "河流穿过田块",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M17_田间曲水.jpg"
+    },
+    {
+      "id": "M18",
+      "name": "月下孤树",
+      "series": "山水聚落",
+      "features": "月与树影呼应",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M18_月下孤树.jpg"
+    },
+    {
+      "id": "M19",
+      "name": "双鸟果枝边带",
+      "series": "连续纹带",
+      "features": "鸟与果实横向排列",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M19_双鸟果枝边带.jpg"
+    },
+    {
+      "id": "M20",
+      "name": "叠扇鱼鳞",
+      "series": "连续纹带",
+      "features": "扇面错列重叠",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M20_叠扇鱼鳞.jpg"
+    },
+    {
+      "id": "M21",
+      "name": "散点四瓣花",
+      "series": "连续纹带",
+      "features": "四瓣花疏密错落",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M21_散点四瓣花.jpg"
+    },
+    {
+      "id": "M22",
+      "name": "叶蔓交织",
+      "series": "连续纹带",
+      "features": "尖叶穿插成藤",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M22_叶蔓交织.jpg"
+    },
+    {
+      "id": "M23",
+      "name": "叠浪长带",
+      "series": "连续纹带",
+      "features": "浪峰连续起伏",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M23_叠浪长带.jpg"
+    },
+    {
+      "id": "M24",
+      "name": "羽眼连锦",
+      "series": "连续纹带",
+      "features": "羽眼对称重复",
+      "source": "AI模拟创作，非历史纹样鉴定",
+      "image": "assets/motifs/M24_羽眼连锦.jpg"
+    }
+  ],
+  "products": [
+    {
+      "id": "U01",
+      "name": "直筒咖啡杯",
+      "material": "陶瓷",
+      "printArea": "205×70 mm",
+      "maxColors": 2,
+      "margin": "杯柄两侧各12 mm留白",
+      "audience": "游客伴手礼",
+      "mockup": "assets/mockups/PH01_陶瓷杯样机.jpg"
+    },
+    {
+      "id": "U02",
+      "name": "帆布袋",
+      "material": "本色棉帆布",
+      "printArea": "220×250 mm",
+      "maxColors": 1,
+      "margin": "正面居中，上口留空",
+      "audience": "展会随身物",
+      "mockup": "assets/mockups/PH02_棉布袋样机.jpg"
+    },
+    {
+      "id": "U03",
+      "name": "窄书签",
+      "material": "厚纹纸",
+      "printArea": "38×125 mm",
+      "maxColors": 2,
+      "margin": "孔中心距顶9 mm，孔周5 mm留白",
+      "audience": "书店小礼物",
+      "mockup": "assets/mockups/PH03_打孔书签样机.jpg"
+    },
+    {
+      "id": "U04",
+      "name": "方杯垫",
+      "material": "木片",
+      "printArea": "65×65 mm",
+      "maxColors": 2,
+      "margin": "四周各3 mm净边",
+      "audience": "桌面小物",
+      "mockup": "assets/mockups/PH04_方杯垫样机.jpg"
+    },
+    {
+      "id": "U05",
+      "name": "线装本",
+      "material": "棉纸封面",
+      "printArea": "110×165 mm",
+      "maxColors": 2,
+      "margin": "靠装订侧留10 mm",
+      "audience": "旅行手记",
+      "mockup": "assets/mockups/PH05_纸面线装本样机.jpg"
+    },
+    {
+      "id": "U06",
+      "name": "包装纸",
+      "material": "无涂层纸",
+      "printArea": "280×400 mm",
+      "maxColors": 1,
+      "margin": "左右边可连续拼接",
+      "audience": "礼盒包装",
+      "mockup": "assets/mockups/PH06_连续纹包装纸样机.jpg"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "D01",
+      "productId": "U01",
+      "motifId": "M01",
+      "mood": "清爽",
+      "check": "看杯柄避让"
+    },
+    {
+      "id": "D02",
+      "productId": "U02",
+      "motifId": "M04",
+      "mood": "轻快",
+      "check": "单色试印"
+    },
+    {
+      "id": "D03",
+      "productId": "U03",
+      "motifId": "M08",
+      "mood": "克制",
+      "check": "出窄长构图"
+    },
+    {
+      "id": "D04",
+      "productId": "U04",
+      "motifId": "M12",
+      "mood": "整齐",
+      "check": "看四角边界"
+    },
+    {
+      "id": "D05",
+      "productId": "U05",
+      "motifId": "M15",
+      "mood": "静谧",
+      "check": "靠装订边留白"
+    },
+    {
+      "id": "D06",
+      "productId": "U06",
+      "motifId": "M22",
+      "mood": "活泼",
+      "check": "看左右接缝"
+    },
+    {
+      "id": "D07",
+      "productId": "U01",
+      "motifId": "M23",
+      "mood": "醒目",
+      "check": "远处也能辨纹"
+    },
+    {
+      "id": "D08",
+      "productId": "U02",
+      "motifId": "M07",
+      "mood": "几何感",
+      "check": "图形不要挤到袋边"
+    },
+    {
+      "id": "D09",
+      "productId": "U03",
+      "motifId": "M03",
+      "mood": "轻盈",
+      "check": "孔边不要压花"
+    },
+    {
+      "id": "D10",
+      "productId": "U04",
+      "motifId": "M06",
+      "mood": "团圆感",
+      "check": "检查中心是否偏移"
+    },
+    {
+      "id": "D11",
+      "productId": "U05",
+      "motifId": "M16",
+      "mood": "安静",
+      "check": "封面下半段留图"
+    },
+    {
+      "id": "D12",
+      "productId": "U06",
+      "motifId": "M24",
+      "mood": "浓密",
+      "check": "缩小后能分清层次"
+    }
+  ],
+  "meta": {
+    "title": "山涧纹样 · 文创提案助手",
+    "nature": "课堂模拟演示；纹样为 AI 模拟创作，非传统出处鉴定",
+    "referencePolicy": "委托方三张原图仅作课堂参考，本站不发布原图。"
+  }
+}
