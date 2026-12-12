@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="根据纹样与产品印区生成可核对的文创打样提案。课堂模拟演示。">
+  <title>山涧纹样｜文创产品提案助手</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="data/catalog.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#workbench">跳转到工作台</a>
+  <header class="site-header">
+    <div class="brand"><span class="brand-mark">山</span><span><strong>山涧纹样</strong><small>产品提案工作台 · 课堂模拟</small></span></div>
+    <div class="status" id="storage-status" aria-live="polite">正在加载资料…</div>
+  </header>
+
+  <main id="workbench">
+    <section class="intro">
+      <div><p class="eyebrow">从纹样到可核对的产品方案</p><h1>让好纹样，落在对的位置。</h1><p>选一张教学创作纹样、一种产品和印刷色数，即可得到构图建议、打样约束、包装短句与产品图提示词。</p></div>
+      <div class="intro-stat"><b>24</b><span>张模拟创作纹样</span><b>6</b><span>种产品载体</span></div>
+    </section>
+
+    <div class="notice" role="note"><b>使用边界</b> 本站展示教学模拟创作。名称只描述可见形态；传统出处、民族归属、传承人和商业授权均未经过核实。页面生成的是规则驱动的模拟提案，不调用真实大模型或生图服务。</div>
+
+    <div class="workspace">
+      <section class="panel controls" aria-labelledby="step1">
+        <div class="panel-heading"><span class="step">01</span><div><h2 id="step1">设定提案</h2><p>先选纹样，再核对载体和色数。</p></div></div>
+        <label for="task-select">快速载入买手任务</label>
+        <select id="task-select"><option value="">自定义组合</option></select>
+        <label for="motif-search">筛选纹样</label>
+        <input id="motif-search" type="search" placeholder="输入编号、名称或系列" autocomplete="off">
+        <label for="motif-select">纹样 <span class="required">必选</span></label>
+        <select id="motif-select"></select>
+        <figure class="source-figure"><img id="motif-image" alt="所选纹样原图"><figcaption id="motif-caption"></figcaption></figure>
+        <label for="product-select">产品 <span class="required">必选</span></label>
+        <select id="product-select"></select>
+        <div class="product-facts" id="product-facts"></div>
+        <label for="color-count">印刷色数</label>
+        <select id="color-count"><option value="1">1 色</option><option value="2">2 色</option></select>
+        <label for="mood-input">设计气质</label>
+        <input id="mood-input" type="text" value="清爽" maxlength="18" placeholder="例如：清爽、克制、醒目">
+        <div class="validation" id="validation" role="alert" hidden></div>
+        <button class="primary" id="generate" type="button">生成提案 <span aria-hidden="true">↗</span></button>
+        <p class="hint">试试：M01 杯 → M01 单色布袋 → M08 窄书签。</p>
+      </section>
+
+      <section class="panel result" aria-labelledby="step2">
+        <div class="panel-heading"><span class="step">02</span><div><h2 id="step2">查看提案</h2><p>预览为构图示意，以打样文件为准。</p></div></div>
+        <div id="result-empty" class="empty"><span class="empty-icon">✳</span><h3>从一张纹样开始</h3><p>点击左侧“生成提案”，查看完整结果和留白校验。</p></div>
+        <div id="result-content" hidden>
+          <div class="result-title"><span id="result-code" class="chip"></span><h3 id="result-name"></h3><p id="result-tagline"></p></div>
+          <div class="visual-grid">
+            <div class="visual-card"><div id="product-stage" class="product-stage" role="img" aria-label="产品构图示意"></div><span>构图示意 · 非真实打样图</span></div>
+            <figure class="mockup-card"><img id="mockup-image" alt="产品载体参考样机"><figcaption>载体参考照 · 图案不随选择变化</figcaption></figure>
+          </div>
+          <div class="detail-grid" id="detail-grid"></div>
+          <h4>设计理由</h4><p class="body-copy" id="reason"></p>
+          <h4>产品图生成提示词</h4><div class="prompt-box"><p id="image-prompt"></p><button type="button" class="minor" id="copy-prompt">复制提示词</button></div>
+          <h4>待核事项</h4><ul id="pending-list" class="pending"></ul>
+          <div class="actions"><button id="save-proposal" type="button" class="primary">保存到对比区</button><button id="copy-proposal" type="button" class="minor">复制整份提案</button><button id="download-txt" type="button" class="minor">下载 TXT</button></div>
+        </div>
+      </section>
+
+      <aside class="panel compare" aria-labelledby="step3">
+        <div class="panel-heading"><span class="step">03</span><div><h2 id="step3">对比与交接</h2><p>保留版本，比较同一纹样的不同载体。</p></div></div>
+        <div id="compare-list" class="compare-list"></div>
+        <div id="compare-detail" class="compare-detail"></div>
+        <div class="side-actions"><button id="export-data" class="minor" type="button">导出 JSON 备份</button><label class="minor file-label" for="import-data">导入 JSON<input id="import-data" type="file" accept=".json,application/json" hidden></label><button id="clear-data" class="text-button" type="button">清空保存的提案</button></div>
+        <div class="evidence"><h3>资料口径</h3><p>规则来自产品印区简表；图案特征来自创作纹样索引。杯子、布袋的附加打样信息来自 ADD01、ADD02。微信文字与同名截图视为一条记录。</p></div>
+      </aside>
+    </div>
+  </main>
+  <footer><span>山涧纹样设计社 · 课堂模拟资料</span><span>纹样编号贯穿选款、设计与打样</span></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
